@@ -1,0 +1,7 @@
+.env
+venv/
+outbox/
+drafts/
+escalations/
+__pycache__/
+.pytest_cache/
