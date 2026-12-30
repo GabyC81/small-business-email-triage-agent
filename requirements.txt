@@ -1,0 +1,4 @@
+openai-agents==0.30.0
+mcp==1.30.0
+pydantic>=2
+pytest>=8
